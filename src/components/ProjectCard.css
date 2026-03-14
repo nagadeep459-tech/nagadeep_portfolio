@@ -1,0 +1,67 @@
+.strip-card {
+  background: var(--surface);
+  padding: 2rem;
+  cursor: none;
+  transition: background 0.25s;
+  text-decoration: none;
+  display: block;
+  border-right: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.strip-card::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--accent);
+  transition: width 0.3s;
+}
+
+.strip-card:hover::before {
+  width: 100%;
+}
+
+.strip-card:hover {
+  background: var(--surface2);
+}
+
+.strip-arrow {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  font-size: 1rem;
+  color: var(--text-muted);
+  transition: color 0.2s, transform 0.2s;
+}
+
+.strip-card:hover .strip-arrow {
+  color: var(--accent);
+  transform: translate(3px, -3px);
+}
+
+.strip-num {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.strip-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+}
+
+.strip-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+}

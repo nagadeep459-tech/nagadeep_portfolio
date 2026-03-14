@@ -1,0 +1,209 @@
+import { useEffect } from 'react'
+import { Link } from 'react-router-dom'
+import useReveal from '../components/useReveal'
+import Marquee from '../components/Marquee'
+import ProjectCard from '../components/ProjectCard'
+import { projects, skills, certs, education } from '../data/projects'
+import './Home.css'
+
+export default function Home() {
+  useReveal()
+
+  // Scroll to top on mount
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [])
+
+  return (
+    <div className="page">
+
+      {/* ── HERO ── */}
+      <div className="hero container">
+        <div className="grid-bg" />
+        <div className="orb orb1" />
+        <div className="orb orb2" />
+
+        <p className="hero-tag">✦ AI & Data Science Engineer</p>
+        <h1 className="hero-title">
+          Reddy Nagadeep
+          <span className="hero-title-line2 gradient-text"> Narasimha Gupta</span>
+        </h1>
+        <p className="hero-sub">
+          Building intelligent systems — from scalable big data pipelines to
+          production-ready deep learning models for medical imaging, sentiment
+          analysis, and beyond.
+        </p>
+        <div className="hero-ctas">
+          <Link className="btn-primary" to="/projects">↗ View Projects</Link>
+          <a className="btn-ghost" href="mailto:nagadeep459@gmail.com">Get in Touch</a>
+        </div>
+
+        <div className="scroll-indicator">
+          <div className="scroll-line" />
+          <span className="scroll-text">SCROLL</span>
+        </div>
+      </div>
+
+      {/* ── MARQUEE ── */}
+      <Marquee />
+
+      {/* ── FEATURED PROJECTS STRIP ── */}
+      <section className="projects-strip">
+        <div className="container">
+          <p className="strip-label">✦ Featured Projects</p>
+          <div className="strip-grid">
+            {projects.map((p) => (
+              <ProjectCard key={p.id} project={p} />
+            ))}
+          </div>
+          <div className="view-all-row">
+            <Link className="btn-ghost" to="/projects">View All Projects ↗</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── ABOUT ── */}
+      <section id="about">
+        <div className="container">
+          <p className="section-eyebrow reveal">✦ About Me</p>
+          <h2 className="section-title reveal">
+            Engineer. Researcher.<br />Problem Solver.
+          </h2>
+          <div className="about-grid">
+            <div className="about-text reveal">
+              <p>I'm <strong>Nagadeep</strong>, an AI & Data Science undergraduate at Amrita
+              Vishwa Vidyapeetham with a CGPA of <strong>8.11</strong>. I specialise in
+              end-to-end ML pipelines — from raw data ingestion to model deployment.</p>
+              <p>My focus areas are <strong>medical imaging with deep learning</strong>, big
+              data analytics using Hadoop/Spark, and full-stack ML-powered applications.</p>
+              <p>Beyond the code, I lead outreach workshops that bring <strong>AI literacy</strong>
+              to high school students, simplifying complex concepts into practical sessions.</p>
+              <p>Languages I speak: <strong>English, Hindi, Telugu</strong>. Sports I play:
+              badminton and cricket. 🏏</p>
+            </div>
+            <div className="reveal">
+              <h3 className="edu-heading">EDUCATION</h3>
+              {education.map((e) => (
+                <div className="edu-card" key={e.inst}>
+                  <div className="edu-inst">{e.inst}</div>
+                  <div className="edu-degree">{e.degree}</div>
+                  <div className="edu-score">{e.score}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── SKILLS ── */}
+      <section className="skills-section">
+        <div className="container">
+          <p className="section-eyebrow reveal">✦ Technical Skills</p>
+          <h2 className="section-title reveal">What I Work With</h2>
+          <div className="skills-grid">
+            {skills.map((s) => (
+              <div className="reveal" key={s.group}>
+                <div className="skill-group-title">{s.group}</div>
+                <ul className="skill-list">
+                  {s.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── CERTIFICATIONS ── */}
+      <section>
+        <div className="container">
+          <p className="section-eyebrow reveal">✦ Certifications</p>
+          <h2 className="section-title reveal">Credentials</h2>
+          <div className="cert-grid">
+            {certs.map((c) => (
+              <div className="cert-card reveal" key={c.name}>
+                <div className="cert-issuer">{c.issuer}</div>
+                <div className="cert-name">{c.name}</div>
+              </div>
+            ))}
+          </div>
+
+          <div className="community-block reveal">
+            <p className="section-eyebrow" style={{ marginBottom: '1rem' }}>✦ Community Outreach</p>
+            <p>
+              Led a student social responsibility initiative delivering <strong>hands-on career
+              guidance and financial literacy</strong> to Classes 9–12. Simplified AI concepts
+              through practical workshops on using AI tools for research, writing, and project
+              management, while sharing real-life examples on earning, managing, and smart spending.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ── CONTACT ── */}
+      <section id="contact" className="contact-section">
+        <div className="container">
+          <p className="section-eyebrow reveal">✦ Contact</p>
+          <h2 className="section-title reveal">Let's Connect</h2>
+          <div className="contact-grid">
+            <div className="reveal">
+              <p className="contact-note">
+                <strong>Open to opportunities & collaborations.</strong>
+                Whether it's a research project, internship, or just a good conversation
+                about AI — reach out anytime.
+              </p>
+              <div className="social-links">
+                <a
+                  className="social-btn"
+                  href="https://github.com/nagadeep459-tech"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  ⌥ GitHub
+                </a>
+                <a
+                  className="social-btn"
+                  href="https://www.linkedin.com/in/nagadeep-r-92778928a"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  ⌘ LinkedIn
+                </a>
+              </div>
+            </div>
+            <div className="contact-info reveal">
+              <a href="mailto:nagadeep459@gmail.com">
+                <div className="contact-icon">✉</div>
+                nagadeep459@gmail.com
+              </a>
+              <a href="tel:+919849468410">
+                <div className="contact-icon">☎</div>
+                +91 98494 68410
+              </a>
+              <a href="https://github.com/nagadeep459-tech" target="_blank" rel="noreferrer">
+                <div className="contact-icon">⌥</div>
+                github.com/nagadeep459-tech
+              </a>
+              <a
+                href="https://www.linkedin.com/in/nagadeep-r-92778928a"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <div className="contact-icon">⌘</div>
+                linkedin.com/in/nagadeep-r
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── FOOTER ── */}
+      <footer className="footer">
+        <div className="footer-copy">© 2025 — Built with passion</div>
+        <div className="footer-name">Nagadeep_</div>
+      </footer>
+
+    </div>
+  )
+}
