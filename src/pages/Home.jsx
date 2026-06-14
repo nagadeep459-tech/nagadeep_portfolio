@@ -9,10 +9,24 @@ import './Home.css'
 export default function Home() {
   useReveal()
 
-  // Scroll to top on mount
   useEffect(() => {
+    const sectionId = window.location.hash.slice(1)
+
+    if (sectionId) {
+      requestAnimationFrame(() => {
+        document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
+      })
+      return
+    }
+
     window.scrollTo(0, 0)
   }, [])
+
+  const scrollToContact = (e) => {
+    e.preventDefault()
+    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
+    window.history.replaceState(null, '', '#contact')
+  }
 
   return (
     <div className="page">
@@ -35,7 +49,7 @@ export default function Home() {
         </p>
         <div className="hero-ctas">
           <Link className="btn-primary" to="/projects">↗ View Projects</Link>
-          <a className="btn-ghost" href="mailto:nagadeep459@gmail.com">Get in Touch</a>
+          <a className="btn-ghost" href="#contact" onClick={scrollToContact}>Get in Touch</a>
         </div>
 
         <div className="scroll-indicator">

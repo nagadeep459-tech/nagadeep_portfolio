@@ -53,15 +53,28 @@ export default function Projects() {
           ))}
         </div>
 
-        {/* ── PUBLICATION CALLOUT ── */}
+        {/* ── RESEARCH CALLOUT ── */}
         <div className="pub-callout reveal">
-          <div className="pub-callout-label">🔬 ONGOING RESEARCH · 2025</div>
-          <p>
-            Developing a <strong>deep learning–based framework for lung condition
-            classification</strong> (Normal, COVID-19, Pneumonia) using hybrid model
-            architectures and hybrid loss functions. Aimed at publication in a
-            peer-reviewed journal.
-          </p>
+          <div className="pub-callout-label">🔬 RESEARCH &amp; PUBLICATIONS</div>
+          <div className="pub-entry">
+            <div className="pub-entry-title">ONGOING RESEARCH · 2026</div>
+            <p>
+              <strong>EEG-Based Music Emotion Recognition</strong> — Co-authoring
+              a manuscript targeted for IEEE, presenting a multi-architecture study
+              using CNN-BiLSTM, FBCL-Net, multimodal EEG-audio fusion, and MuSE-GAT
+              for music-induced emotion classification on the MUSIN-G dataset.
+              Manuscript in preparation for submission.
+            </p>
+          </div>
+          <div className="pub-entry">
+            <div className="pub-entry-title">IEEE PUBLICATION</div>
+            <p>
+              <strong>SafeRepurpose</strong> — AI-driven personalized drug
+              repurposing and interaction safety analysis framework combining
+              multimodal biomedical data fusion, DDI risk prediction, ADR scoring,
+              and explainable model outputs.
+            </p>
+          </div>
         </div>
 
       </div>

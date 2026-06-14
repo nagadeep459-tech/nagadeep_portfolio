@@ -131,13 +131,28 @@
   font-size: 0.65rem;
   color: var(--accent2);
   letter-spacing: 0.15em;
-  margin-bottom: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.pub-entry + .pub-entry {
+  margin-top: 1.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(123, 92, 255, 0.22);
+}
+
+.pub-entry-title {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  margin-bottom: 0.55rem;
 }
 
 .pub-callout p {
   color: var(--text-muted);
   font-size: 0.95rem;
   line-height: 1.7;
+  margin: 0;
 }
 
 .pub-callout strong {

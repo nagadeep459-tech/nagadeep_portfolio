@@ -1,8 +1,21 @@
-import { Link, useLocation } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router-dom'
 import './Navbar.css'
 
 export default function Navbar() {
   const { pathname } = useLocation()
+  const navigate = useNavigate()
+
+  const scrollToHomeSection = (e, sectionId) => {
+    e.preventDefault()
+
+    if (pathname === '/') {
+      document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' })
+      window.history.replaceState(null, '', `#${sectionId}`)
+      return
+    }
+
+    navigate(`/#${sectionId}`)
+  }
 
   return (
     <nav className="navbar">
@@ -12,11 +25,7 @@ export default function Navbar() {
         <li>
           <a
             href="#about"
-            onClick={(e) => {
-              if (pathname !== '/') return
-              e.preventDefault()
-              document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })
-            }}
+            onClick={(e) => scrollToHomeSection(e, 'about')}
           >
             ABOUT
           </a>
@@ -25,11 +34,7 @@ export default function Navbar() {
         <li>
           <a
             href="#contact"
-            onClick={(e) => {
-              if (pathname !== '/') return
-              e.preventDefault()
-              document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })
-            }}
+            onClick={(e) => scrollToHomeSection(e, 'contact')}
           >
             CONTACT
           </a>

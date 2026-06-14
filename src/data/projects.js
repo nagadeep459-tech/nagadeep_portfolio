@@ -1,6 +1,22 @@
 export const projects = [
   {
     id: '01',
+    name: 'EEG-Based Music Emotion Recognition',
+    shortName: 'EEG Emotion Recognition',
+    desc: `Multi-architecture study of emotion recognition from EEG signals recorded during music listening, using the MUSIN-G dataset (OpenNeuro ds003774). Developed and benchmarked four models — a CNN-BiLSTM baseline, FBCL-Net with supervised contrastive learning, a Multimodal EEG-Audio Fusion Network using Wav2Vec2 embeddings with SHAP-based explainability, and MuSE-GAT, a graph attention network modeling electrode-level functional connectivity. MuSE-GAT achieved 54.8% subject-independent accuracy under Leave-One-Subject-Out cross-validation, with interpretable connectivity biomarkers. Work is being prepared for IEEE submission.`,
+    tags: ['Python', 'PyTorch', 'PyTorch Geometric', 'EEG', 'Graph Attention Networks', 'Wav2Vec2', 'SHAP', 'Contrastive Learning'],
+    github: 'https://github.com/nagadeep459-tech/eeg-music-emotion-recognition',
+  },
+  {
+    id: '02',
+    name: 'LightGNN — Lightweight Graph Neural Networks',
+    shortName: 'LightGNN',
+    desc: `Implemented and evaluated lightweight graph learning models for node classification and link prediction on citation networks. Compared pre-propagation, global attention, and node-wise attention variants against GCN, SGC, and SIGN baselines across Cora, Citeseer, and PubMed datasets with multi-run evaluation.`,
+    tags: ['Python', 'PyTorch', 'PyTorch Geometric', 'GNN', 'Node Classification', 'Link Prediction'],
+    github: 'https://github.com/nagadeep459-tech',
+  },
+  {
+    id: '03',
     name: 'AI-Driven Point-of-Care Ultrasound Classification',
     shortName: 'Ultrasound Classification',
     desc: `Built a multi-class lung ultrasound (LUS) classifier capable of distinguishing COVID-19, Pneumonia, and Normal cases using state-of-the-art CNN architectures. The system leverages EfficientNetV2L, DenseNet201, and Xception with advanced augmentation strategies and Grad-CAM explainability for clinical interpretability. Achieved up to 97% classification accuracy evaluated via precision-recall curves and confusion matrices.`,
@@ -8,7 +24,7 @@ export const projects = [
     github: 'https://github.com/nagadeep459-tech',
   },
   {
-    id: '02',
+    id: '04',
     name: 'Big Data Movie Review Sentiment Analysis',
     shortName: 'Sentiment Analysis',
     desc: `Designed and built an end-to-end big data sentiment pipeline using Hadoop HDFS and Apache Spark for large-scale movie review processing. Implemented text preprocessing and feature extraction using TF-IDF and Word2Vec, then trained sentiment classifiers with Spark MLlib. Delivered a REST-based backend and an interactive chatbot frontend for real-time sentiment prediction.`,
@@ -16,7 +32,7 @@ export const projects = [
     github: 'https://github.com/nagadeep459-tech',
   },
   {
-    id: '03',
+    id: '05',
     name: 'Eventora — Event Management Web Platform',
     shortName: 'Eventora',
     desc: `A fully responsive event management web application built with React, Styled-Components, and Framer Motion on the frontend, paired with a Node.js + PostgreSQL backend. Features smooth animated transitions, accessible UI components, and content-rich interactive sections. Emphasis on polished micro-interactions and performance.`,
@@ -24,13 +40,23 @@ export const projects = [
     github: 'https://github.com/nagadeep459-tech',
   },
   {
-    id: '04',
+    id: '06',
+    name: 'SafeRepurpose — AI Drug Repurposing & Interaction Safety',
+    shortName: 'SafeRepurpose',
+    desc: `Built a multimodal AI pipeline for personalized drug repurposing that combines molecular graphs, patient genomic signals, and clinical pharmacovigilance data. The system uses GNN-based molecular encoders, DDI severity classification, ADR risk prediction, SHAP explainability, and uncertainty-aware scoring to rank safer repurposing candidates.`,
+    tags: ['Python', 'PyTorch Geometric', 'RDKit', 'XGBoost', 'SHAP', 'DrugBank', 'Biomedical AI'],
+    github: 'https://github.com/nagadeep459-tech',
+  },
+  {
+    id: '07',
     name: 'Speech Processing — Music Genre Classification',
     shortName: 'Music Genre Classifier',
     desc: `Developed a deep learning pipeline to classify music genres from raw audio using MFCC (Mel-Frequency Cepstral Coefficients) and Chroma features as inputs. Trained and benchmarked both CNN and Transformer-based architectures on real-world music datasets to push classification accuracy and generalisation.`,
     tags: ['Python', 'CNN', 'Transformer', 'MFCC', 'Chroma Features', 'Audio ML'],
     github: 'https://github.com/nagadeep459-tech',
   },
+  
+  
 ]
 
 export const skills = [
