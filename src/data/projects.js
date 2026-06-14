@@ -13,7 +13,7 @@ export const projects = [
     shortName: 'LightGNN',
     desc: `Implemented and evaluated lightweight graph learning models for node classification and link prediction on citation networks. Compared pre-propagation, global attention, and node-wise attention variants against GCN, SGC, and SIGN baselines across Cora, Citeseer, and PubMed datasets with multi-run evaluation.`,
     tags: ['Python', 'PyTorch', 'PyTorch Geometric', 'GNN', 'Node Classification', 'Link Prediction'],
-    github: 'https://github.com/nagadeep459-tech',
+    github: 'https://github.com/nagadeep459-tech/LightGNN',
   },
   {
     id: '03',
@@ -21,7 +21,7 @@ export const projects = [
     shortName: 'Ultrasound Classification',
     desc: `Built a multi-class lung ultrasound (LUS) classifier capable of distinguishing COVID-19, Pneumonia, and Normal cases using state-of-the-art CNN architectures. The system leverages EfficientNetV2L, DenseNet201, and Xception with advanced augmentation strategies and Grad-CAM explainability for clinical interpretability. Achieved up to 97% classification accuracy evaluated via precision-recall curves and confusion matrices.`,
     tags: ['Python', 'TensorFlow/Keras', 'EfficientNetV2L', 'DenseNet201', 'Xception', 'Grad-CAM', 'Medical Imaging'],
-    github: 'https://github.com/nagadeep459-tech',
+    github: 'https://github.com/nagadeep459-tech/lung-ultrasound-disease-classification',
   },
   {
     id: '04',
@@ -29,7 +29,7 @@ export const projects = [
     shortName: 'Sentiment Analysis',
     desc: `Designed and built an end-to-end big data sentiment pipeline using Hadoop HDFS and Apache Spark for large-scale movie review processing. Implemented text preprocessing and feature extraction using TF-IDF and Word2Vec, then trained sentiment classifiers with Spark MLlib. Delivered a REST-based backend and an interactive chatbot frontend for real-time sentiment prediction.`,
     tags: ['Hadoop HDFS', 'Apache Spark', 'MLlib', 'TF-IDF', 'Word2Vec', 'REST API', 'NLP'],
-    github: 'https://github.com/nagadeep459-tech',
+    github: 'https://github.com/nagadeep459-tech/Sentiment_analysis',
   },
   {
     id: '05',
@@ -37,7 +37,7 @@ export const projects = [
     shortName: 'Eventora',
     desc: `A fully responsive event management web application built with React, Styled-Components, and Framer Motion on the frontend, paired with a Node.js + PostgreSQL backend. Features smooth animated transitions, accessible UI components, and content-rich interactive sections. Emphasis on polished micro-interactions and performance.`,
     tags: ['React.js', 'Styled-Components', 'Framer Motion', 'Node.js', 'PostgreSQL', 'Full Stack'],
-    github: 'https://github.com/nagadeep459-tech',
+    github: 'https://github.com/nagadeep459-tech/Eventora',
   },
   {
     id: '06',
@@ -45,7 +45,7 @@ export const projects = [
     shortName: 'SafeRepurpose',
     desc: `Built a multimodal AI pipeline for personalized drug repurposing that combines molecular graphs, patient genomic signals, and clinical pharmacovigilance data. The system uses GNN-based molecular encoders, DDI severity classification, ADR risk prediction, SHAP explainability, and uncertainty-aware scoring to rank safer repurposing candidates.`,
     tags: ['Python', 'PyTorch Geometric', 'RDKit', 'XGBoost', 'SHAP', 'DrugBank', 'Biomedical AI'],
-    github: 'https://github.com/nagadeep459-tech',
+    github: 'https://github.com/nagadeep459-tech/SafeRepurpose',
   },
   {
     id: '07',
