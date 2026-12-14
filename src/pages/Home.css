@@ -132,7 +132,7 @@
 
 .strip-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1px;
   border: 1px solid var(--border);
 }
@@ -201,6 +201,101 @@
   font-family: 'Space Mono', monospace;
   font-size: 0.72rem;
   color: var(--accent);
+}
+
+/* ── EXPERIENCE ── */
+.exp-section {
+  border-top: 1px solid var(--border);
+}
+
+.exp-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2rem;
+  transition: border-color 0.2s;
+}
+
+.exp-card:hover {
+  border-color: var(--accent);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.exp-role {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.exp-org {
+  color: var(--accent);
+  font-family: 'Space Mono', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
+.exp-period {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  padding: 0.35rem 0.75rem;
+  border-radius: 2px;
+}
+
+.exp-paper {
+  background: linear-gradient(135deg, rgba(123, 92, 255, 0.12), rgba(79, 255, 176, 0.05));
+  border: 1px solid rgba(123, 92, 255, 0.3);
+  border-radius: 4px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.25rem;
+}
+
+.exp-paper-badge {
+  display: inline-block;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.65rem;
+  color: var(--accent2);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.exp-paper p {
+  color: var(--text);
+  font-weight: 500;
+  line-height: 1.55;
+  font-size: 0.95rem;
+}
+
+.exp-list {
+  list-style: none;
+}
+
+.exp-list li {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  line-height: 1.7;
+  padding: 0.35rem 0;
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.exp-list li::before {
+  content: '▸';
+  color: var(--accent);
+  font-size: 0.7rem;
+  flex-shrink: 0;
 }
 
 /* ── SKILLS ── */
@@ -375,8 +470,16 @@
 }
 
 /* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  .strip-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 768px) {
   .about-grid,
   .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
   .hero-title { font-size: clamp(2rem, 10vw, 3.5rem); }
+}
+
+@media (max-width: 600px) {
+  .strip-grid { grid-template-columns: 1fr; }
 }

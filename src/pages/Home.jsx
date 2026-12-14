@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import useReveal from '../components/useReveal'
 import Marquee from '../components/Marquee'
 import ProjectCard from '../components/ProjectCard'
-import { projects, skills, certs, education } from '../data/projects'
+import { projects, experience, skills, certs, education } from '../data/projects'
 import './Home.css'
 
 export default function Home() {
@@ -86,10 +86,12 @@ export default function Home() {
           <div className="about-grid">
             <div className="about-text reveal">
               <p>I'm <strong>Nagadeep</strong>, an AI & Data Science undergraduate at Amrita
-              Vishwa Vidyapeetham with a CGPA of <strong>8.11</strong>. I specialise in
-              end-to-end ML pipelines — from raw data ingestion to model deployment.</p>
-              <p>My focus areas are <strong>medical imaging with deep learning</strong>, big
-              data analytics using Hadoop/Spark, and full-stack ML-powered applications.</p>
+              Vishwa Vidyapeetham with a CGPA of <strong>8.16</strong>. I specialise in
+              end-to-end ML pipelines — from raw data ingestion to model training,
+              optimization, and deployment.</p>
+              <p>My focus areas are <strong>deep learning, computer vision, and graph neural
+              networks</strong> — spanning EEG emotion recognition, multi-agent thermal
+              search &amp; rescue, biomedical AI, and full-stack data-driven applications.</p>
               <p>Beyond the code, I lead outreach workshops that bring <strong>AI literacy</strong>
               to high school students, simplifying complex concepts into practical sessions.</p>
               <p>Languages I speak: <strong>English, Hindi, Telugu</strong>. Sports I play:
@@ -106,6 +108,34 @@ export default function Home() {
               ))}
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ── EXPERIENCE ── */}
+      <section className="exp-section">
+        <div className="container">
+          <p className="section-eyebrow reveal">✦ Research Experience &amp; Publication</p>
+          <h2 className="section-title reveal">Where I've Contributed</h2>
+          {experience.map((exp) => (
+            <div className="exp-card reveal" key={exp.org}>
+              <div className="exp-header">
+                <div>
+                  <div className="exp-role">{exp.role}</div>
+                  <div className="exp-org">{exp.org}</div>
+                </div>
+                <div className="exp-period">{exp.period}</div>
+              </div>
+              <div className="exp-paper">
+                <span className="exp-paper-badge">ICogSys 2026 · Published Paper</span>
+                <p>{exp.paperTitle}</p>
+              </div>
+              <ul className="exp-list">
+                {exp.highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -144,12 +174,16 @@ export default function Home() {
           </div>
 
           <div className="community-block reveal">
-            <p className="section-eyebrow" style={{ marginBottom: '1rem' }}>✦ Community Outreach</p>
+            <p className="section-eyebrow" style={{ marginBottom: '1rem' }}>
+              ✦ Community Outreach · SSR Project (2025)
+            </p>
             <p>
-              Led a student social responsibility initiative delivering <strong>hands-on career
-              guidance and financial literacy</strong> to Classes 9–12. Simplified AI concepts
-              through practical workshops on using AI tools for research, writing, and project
-              management, while sharing real-life examples on earning, managing, and smart spending.
+              Led a Student Social Responsibility initiative at{' '}
+              <strong>St. Mary&apos;s Residential School, Kollam</strong> delivering{' '}
+              <strong>hands-on academic guidance and financial literacy</strong> to Classes 9–12.
+              Simplified AI concepts through practical workshops on using AI tools for research,
+              writing, and project management, while sharing real-life examples on earning,
+              money management, and smart spending.
             </p>
           </div>
         </div>
@@ -214,7 +248,7 @@ export default function Home() {
 
       {/* ── FOOTER ── */}
       <footer className="footer">
-        <div className="footer-copy">© 2025 — Built with passion</div>
+        <div className="footer-copy">© 2026 — Built with passion</div>
         <div className="footer-name">Nagadeep_</div>
       </footer>
 

@@ -57,13 +57,16 @@ export default function Projects() {
         <div className="pub-callout reveal">
           <div className="pub-callout-label">🔬 RESEARCH &amp; PUBLICATIONS</div>
           <div className="pub-entry">
-            <div className="pub-entry-title">ONGOING RESEARCH · 2026</div>
+            <div className="pub-entry-title">ICOGSYS 2026 PUBLICATION · AMRITA MIND BRAIN CENTER</div>
             <p>
-              <strong>EEG-Based Music Emotion Recognition</strong> — Co-authoring
-              a manuscript targeted for IEEE, presenting a multi-architecture study
-              using CNN-BiLSTM, FBCL-Net, multimodal EEG-audio fusion, and MuSE-GAT
-              for music-induced emotion classification on the MUSIN-G dataset.
-              Manuscript in preparation for submission.
+              <strong>
+                EEG Feature Representation and Multimodal Fusion Design in Cross-Subject
+                Music-Based Emotion Recognition: A Controlled Comparison of Four ML Architectures
+              </strong>{' '}
+              — Accepted for presentation and published at <strong>ICogSys 2026</strong> following
+              a Research Internship at the Amrita Mind Brain Center (Mar–Oct 2026). Evaluates
+              CNN-BiLSTM, FBCL-Net, Multimodal EEG-Audio Fusion, and MuSE-GAT for subject-independent
+              music emotion recognition on the MUSIN-G dataset.
             </p>
           </div>
           <div className="pub-entry">
@@ -81,7 +84,7 @@ export default function Projects() {
 
       {/* ── FOOTER ── */}
       <footer className="footer">
-        <div className="footer-copy">© 2025 — Nagadeep Narasimha Gupta</div>
+        <div className="footer-copy">© 2026 — Nagadeep Narasimha Gupta</div>
         <Link className="footer-name" to="/">← Home</Link>
       </footer>
     </div>

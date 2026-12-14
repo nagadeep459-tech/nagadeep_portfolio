@@ -1,9 +1,9 @@
 import './Marquee.css'
 
 const items = [
-  'TensorFlow', 'Apache Spark', 'Deep Learning', 'Computer Vision',
-  'Hadoop HDFS', 'React.js', 'Python', 'Medical Imaging',
-  'NLP & MLlib', 'AWS Cloud',
+  'PyTorch', 'YOLOv8', 'Multi-Agent RL', 'Deep Learning',
+  'Computer Vision', 'Next.js & FastAPI', 'Apache Spark', 'Python',
+  'Graph Neural Networks', 'NLP & LLMs', 'PostgreSQL', 'AWS Cloud',
 ]
 
 export default function Marquee() {
